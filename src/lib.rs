@@ -78,6 +78,7 @@ pub extern crate typenum;
 
 pub mod aliases;
 pub mod fix_value;
+mod float;
 pub mod prelude;
 pub mod util;
 
