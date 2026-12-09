@@ -32,3 +32,4 @@ typenum = { version = "1.17.0", features = ["i128"] }
 
 [dev-dependencies]
 anyhow = "1.0.82"
+proptest = "1.12.0"
