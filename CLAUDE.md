@@ -37,6 +37,7 @@ Scale changes are tracked at the type level. Multiplying two `Fix` values produc
 | `fix_value.rs` | Concrete serializable types (`UFixValue8`–`UFixValue128`, `IFixValue8`–`IFixValue128`) for Anchor on-chain storage, generated via macros |
 | `aliases.rs` | Pre-defined type aliases: `binary::` (base-2), `decimal::` (base-10), `si::` (SI prefixes like Milli, Kilo), `iec::` (IEC prefixes like Kibi, Mebi) |
 | `util.rs` | `FixExt` trait providing `.one()` and `.zero()` for base-10 negative-exponent types |
+| `float.rs` | `f64` conversions on base-10 types: `to_f64`, `from_f64`, `to_positive_f64` |
 | `prelude.rs` | Re-exports of all public items |
 
 ### Key Design Patterns
@@ -51,4 +52,4 @@ Scale changes are tracked at the type level. Multiplying two `Fix` values produc
 
 ## Development Environment
 
-Uses Nix flakes (see `flake.nix`) with Rust 1.81.0. If using direnv, the `.envrc` activates the Nix shell automatically.
+Uses Nix flakes (see `flake.nix`) with Rust 1.88.0. If using direnv, the `.envrc` activates the Nix shell automatically.

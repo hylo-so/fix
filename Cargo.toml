@@ -1,6 +1,6 @@
 [package]
 name = "hylo-fix"
-version = "0.9.0"
+version = "0.9.1"
 edition = "2021"
 description = "Fixed-point number types with Solana Anchor support"
 authors = ["0xPlish <plish@hylo.so>", "Curtis McEnroe <programble@gmail.com>"]
@@ -32,3 +32,4 @@ typenum = { version = "1.17.0", features = ["i128"] }
 
 [dev-dependencies]
 anyhow = "1.0.82"
+proptest = "1.12.0"
